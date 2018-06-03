@@ -5,3 +5,4 @@
 5. 赵斌 https://github.com/GKilm/security_primary
 6. 杜迪 https://github.com/TenSeventeen/SpringSecurityDemo
 7. 刘欣 https://github.com/549032340/6.1SpirngSecurity.git
+8. 叶亮 https://github.com/Mr-Yeliang/Sping-Security
