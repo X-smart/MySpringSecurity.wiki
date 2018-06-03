@@ -4,3 +4,4 @@
 4. 王涛 https://github.com/wangtao-Allen/SpringSecurity
 5. 赵斌 https://github.com/GKilm/security_primary
 6. 杜迪 https://github.com/TenSeventeen/SpringSecurityDemo
+7. 刘欣 https://github.com/549032340/6.1SpirngSecurity.git
